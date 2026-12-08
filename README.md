@@ -21,6 +21,8 @@ Each item is a question with an owner and evidence. If an answer is unclear, tha
 - [Data type mapping](https://datrick.com/sql-server-to-postgresql-data-type-mapping): which mappings change behavior.
 - [T-SQL to PL/pgSQL conversion](https://datrick.com/t-sql-to-plpgsql-stored-procedure-conversion): what causes rework in procedural code.
 - [Migration tools](https://datrick.com/sql-server-to-postgresql-migration-tools): what each tool does and what none of them cover.
+- [Cost and timeline](https://datrick.com/sql-server-to-postgresql-migration-cost-and-timeline): the counts that set the size of a migration, and how to get from them to an estimate.
+- [Tenant by tenant](https://datrick.com/sql-server-to-postgresql-phased-multi-tenant-migration): moving a multi-tenant platform one tenant at a time instead of in one cutover.
 
 ## Contributing
 
